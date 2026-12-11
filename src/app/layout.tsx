@@ -3,6 +3,8 @@ import { Poppins } from "next/font/google";
 import { ReactNode } from "react";
 import { Metadata } from "next";
 import dynamic from "next/dynamic";
+import GoogleAnalytics from "@/components/common/GoogleAnalytics";
+import UnregisterSW from "@/components/common/UnregisterServiceWorker";
 import { navMenus } from "@/data/navMenus";
 const poppins = Poppins({
   weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
@@ -87,22 +89,10 @@ export const metadata: Metadata = {
   creator: "Sabbir Bin Abbas",
   other: { "google-adsense-account": "ca-pub-9764366494635767" },
 };
-const GoogleAnalytics = dynamic(
-  () => import("@/components/common/GoogleAnalytics"),
-  {
-    ssr: false,
-  },
-);
 const FloatingNavbar = dynamic(
   () => import("@/components/navbar/FloatingNavbar"),
 );
 const ScrollToTop = dynamic(() => import("@/components/common/ScrollToTop"));
-const UnregisterSW = dynamic(
-  () => import("@/components/common/UnregisterServiceWorker"),
-  {
-    ssr: false,
-  },
-);
 const isDebug = process.env.NODE_ENV === "development";
 const personJsonLd = {
   "@context": "https://schema.org",
