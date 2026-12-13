@@ -50,23 +50,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  icons: [
-    {
-      url: "/logo.svg",
-      rel: "icon",
-      type: "image/svg+xml",
-    },
-    {
-      url: "/logo.svg",
-      rel: "apple-touch-icon",
-      type: "image/svg+xml",
-    },
-    {
-      url: "/logo.svg",
-      rel: "shortcut icon",
-      type: "image/svg+xml",
-    },
-  ],
   keywords: [
     "sabbir bin abbas",
     "sabbirba.com",
