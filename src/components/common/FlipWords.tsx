@@ -49,14 +49,12 @@ export const FlipWords = ({
         }}
         exit={{
           opacity: 0,
-          y: -40,
-          x: 40,
+          y: 10,
           filter: "blur(8px)",
-          scale: 2,
           position: "absolute",
         }}
         className={cn(
-          "z-10 inline-block relative text-left text-[var(--textColor)] dark:text-[var(--textColor)] ml-2",
+          "z-10 relative flex flex-wrap justify-center gap-x-[0.25em] text-center text-[var(--textColor)] dark:text-[var(--textColor)]",
           className,
         )}
         key={currentWord}
@@ -78,7 +76,7 @@ export const FlipWords = ({
               delay: index * 0.08,
               duration: 1,
             }}
-            className="inline-block mr-2"
+            className="inline-block"
           >
             {letter}
           </motion.span>

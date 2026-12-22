@@ -15,16 +15,18 @@ const HomeSection1 = ({
     >
       <ConstrainedBox classNames="px-4 py-8 pt-16 z-20 items-center justify-center">
         <Column classNames="w-full items-center justify-center">
-          <h1 className="inline-flex items-center">
+          <h1 className="relative flex w-full flex-col items-center text-center">
             <span className="text-2xl/normal sm:text-3xl/normal md:text-5xl/normal lg:text-6xl/normal xl:text-7xl/normal dark:text-[var(--textColor)] text-[var(--textColor)] font-bold text-center">
               Hi there, I am
             </span>
-            <FlipWords
-              words={["Sabbir Bin Abbas", "@sabbirba"]}
-              className="text-2xl/normal sm:text-3xl/normal md:text-5xl/normal lg:text-6xl/normal xl:text-7xl/normal dark:text-[var(--primaryColor)] text-[var(--primaryColor)] font-bold text-center"
-            />
+            <span className="relative flex w-full justify-center">
+              <FlipWords
+                words={["Sabbir Bin Abbas", "@sabbirba"]}
+                className="text-2xl/normal sm:text-3xl/normal md:text-5xl/normal lg:text-6xl/normal xl:text-7xl/normal dark:text-[var(--primaryColor)] text-[var(--primaryColor)] font-bold text-center"
+              />
+            </span>
           </h1>
-          <p className="text-xl font-bold mt-4 dark:text-[var(--textColorLight)] text-[var(--textColorLight)]">
+          <p className="text-center text-xl font-bold mt-4 dark:text-[var(--textColorLight)] text-[var(--textColorLight)]">
             Passionate Full Stack Developer
           </p>
           <p className="text-sm/normal md:text-base/normal mt-2 dark:text-[var(--textColorLight)] text-[var(--textColorLight)] text-center max-w-2xl">
