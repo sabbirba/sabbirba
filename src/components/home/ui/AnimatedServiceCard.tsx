@@ -26,7 +26,7 @@ const IconSkeleton = ({
 }>) => {
   return (
     <div className="overflow-hidden h-full relative flex items-center justify-center">
-      <div className="flex flex-row flex-shrink-0 justify-center items-center gap-2">
+      <div className="flex flex-row shrink-0 justify-center items-center gap-2">
         <IconContainer className="h-8 w-8 circle-1">
           <Image
             src={item.icons[0]}
@@ -94,7 +94,7 @@ const IconSkeleton = ({
         </IconContainer>
       </div>
 
-      <div className="h-40 w-px absolute top-20 m-auto z-40 bg-gradient-to-b from-transparent via-[var(--primaryColor)] to-transparent animate-move">
+      <div className="h-40 w-px absolute top-20 m-auto z-40 bg-linear-to-b/srgb from-transparent via-[var(--primaryColor)] to-transparent animate-move">
         <div className="w-10 h-32 top-1/2 -translate-y-1/2 absolute -left-10">
           <Sparkles />
         </div>

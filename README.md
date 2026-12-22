@@ -63,7 +63,7 @@ I love building modern web applications, exploring new technologies, and sharing
 </p>
 
 <p align="center">
-  <a href="https://sabbirbinabbas.web.app">
+  <a href="https://sabbirba.com">
     <img src="https://img.shields.io/badge/Website-24292F?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/sabbir-bin-abbas-9320a6196/">

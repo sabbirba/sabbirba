@@ -19,7 +19,7 @@ const SocialButton = ({ text, icon, url }: ISocialLinkItem) => {
             className="w-[1.5rem] h-auto aspect-square"
           />
         ) : (
-          <FontAwesomeIcon icon={icon} />
+          <FontAwesomeIcon widthAuto icon={icon} />
         )}
       </span>
 

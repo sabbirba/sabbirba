@@ -1,9 +1,8 @@
-import "./globals.scss";
+import "./globals.css";
 import { Poppins } from "next/font/google";
 import { ReactNode } from "react";
 import { Metadata } from "next";
 import dynamic from "next/dynamic";
-import GoogleAnalytics from "@/components/common/GoogleAnalytics";
 import UnregisterSW from "@/components/common/UnregisterServiceWorker";
 import { navMenus } from "@/data/navMenus";
 const poppins = Poppins({
@@ -141,8 +140,6 @@ const RootLayout = ({
           crossOrigin="anonymous"
         ></script>
       </head>
-      {isDebug ? null : <GoogleAnalytics />}
-
       <body className={isDebug ? "debug-screens" : ""}>
         <script
           type="application/ld+json"

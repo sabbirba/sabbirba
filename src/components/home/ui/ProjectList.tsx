@@ -63,19 +63,17 @@ const ProjectList = ({
       </Row>
 
       <Row classNames="w-full items-center justify-center gap-4 mt-16">
-        {}
         <button
           type="button"
-          className={`app__outlined_btn !px-4 !py-2 !text-base/6 !font-normal ${isAtStart ? "invisible" : "visible"}`}
+          className={`app__outlined_btn px-4! py-2! text-base/6! font-normal! ${isAtStart ? "invisible" : "visible"}`}
           onClick={_handleOnClickPrev}
         >
           Previous
         </button>
 
-        {}
         <button
           type="button"
-          className={`app__outlined_btn !px-4 !py-2 !text-base/6 !font-normal ${isAtEnd ? "invisible" : "visible"}`}
+          className={`app__outlined_btn px-4! py-2! text-base/6! font-normal! ${isAtEnd ? "invisible" : "visible"}`}
           onClick={_handleOnClickNext}
         >
           Next

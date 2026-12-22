@@ -10,7 +10,7 @@ const HomeSection1 = ({
 }>) => {
   return (
     <ResponsiveBox
-      classNames="dark:bg-[var(--bgColor)] bg-[var(--bgColor)] dark:bg-grid-white/[0.1] bg-grid-white/[0.1] min-h-screen items-center justify-center relative overflow-hidden rounded-md"
+      classNames="dark:bg-[var(--bgColor)] bg-[var(--bgColor)] pattern-grid min-h-screen items-center justify-center relative overflow-hidden rounded-md"
       id={id}
     >
       <ConstrainedBox classNames="px-4 py-8 pt-16 z-20 items-center justify-center">
@@ -51,12 +51,12 @@ const HomeSection1 = ({
                   key={`social-link-${index}`}
                   href={link.url}
                   target="_blank"
-                  className="app__outlined_btn !rounded-full !p-2 lg:!p-3 !aspect-square !border-[var(--textColor)]"
+                  className="app__outlined_btn rounded-full! p-2! lg:p-3! aspect-square! border-[var(--textColor)]!"
                   aria-label={`${link.name}`}
                 >
                   <span className="text-base/6 text-[var(--whiteColor)]">
                     {typeof link.icon === "string" ? null : (
-                      <FontAwesomeIcon icon={link.icon} />
+                      <FontAwesomeIcon widthAuto icon={link.icon} />
                     )}
                   </span>
                 </Link>

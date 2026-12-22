@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowUpLong } from "@fortawesome/free-solid-svg-icons";
-import styles from "@/app/scroll.module.scss";
+import styles from "@/app/scroll.module.css";
 const ScrollToTop = () => {
   const [showTopBtn, setShowTopBtn] = useState<boolean>(false);
   useEffect(() => {
@@ -27,7 +27,11 @@ const ScrollToTop = () => {
     <div className={styles.topToBottom}>
       {showTopBtn ? (
         <button onClick={goToTop} className={styles.btnStyle}>
-          <FontAwesomeIcon icon={faArrowUpLong} className={styles.iconStyle} />
+          <FontAwesomeIcon
+            widthAuto
+            icon={faArrowUpLong}
+            className={styles.iconStyle}
+          />
         </button>
       ) : null}
     </div>
