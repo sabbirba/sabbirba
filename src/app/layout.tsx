@@ -81,6 +81,7 @@ const personJsonLd = {
   "@type": "Person",
   name: "Sabbir Bin Abbas",
   url: "https://sabbirba.com",
+  image: "https://sabbirba.com/sabbir-bin-abbas.jpg",
   email: "mailto:mail@sabbirba.com",
   sameAs: [
     "https://github.com/sabbirba",
