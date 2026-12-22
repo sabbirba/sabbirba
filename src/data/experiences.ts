@@ -1,6 +1,17 @@
 import { IExperienceItem } from "@/types";
 const experiences: IExperienceItem[] = [
   {
+    designation: "Member, Network Team",
+    company: "BRACU Mongol-Tori",
+    startDate: "Oct 2026",
+    isCurrentJob: true,
+    location: "BRAC University, Dhaka",
+    description: [
+      "Member of the Network team in BRAC University's student-led Mars rover project.",
+      "The team designs and builds rovers for the University Rover Challenge.",
+    ],
+  },
+  {
     designation: "Info-tech Affairs Secretary",
     company: "Lamppost - light for rights..",
     startDate: "May 2018",

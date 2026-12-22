@@ -24,20 +24,20 @@ const poppins = Poppins({
   ],
 });
 const description =
-  "Sabbir Bin Abbas is a proficient Software Engineer and Full Stack Developer from Bangladesh, skilled in front-end and back-end development using modern tech stacks.";
+  "Sabbir Bin Abbas is a full stack and mobile developer from Bangladesh. Builds apps and websites used by students and non-profits, including PreConnect for BRAC University.";
 export const metadata: Metadata = {
   metadataBase: new URL("https://sabbirba.com"),
-  title: "Sabbir Bin Abbas – Software Engineer & Full Stack Developer",
+  title: "Sabbir Bin Abbas – Full Stack & Mobile Developer",
   description,
   alternates: { canonical: "/" },
   openGraph: {
     type: "profile",
     url: "https://sabbirba.com",
     siteName: "Sabbir Bin Abbas",
-    title: "Sabbir Bin Abbas – Software Engineer & Full Stack Developer",
+    title: "Sabbir Bin Abbas – Full Stack & Mobile Developer",
     description,
   },
-  twitter: { card: "summary" },
+  twitter: { card: "summary_large_image" },
   robots: {
     index: true,
     follow: true,
@@ -88,7 +88,7 @@ const personJsonLd = {
     "https://www.instagram.com/sabbir_bin_abbas",
     "https://www.youtube.com/@Sabbirba10",
   ],
-  jobTitle: "Software Engineer",
+  jobTitle: "Full Stack & Mobile Developer",
   knowsAbout: [
     "Software Engineering",
     "Full Stack Development",
@@ -100,6 +100,10 @@ const personJsonLd = {
     "JavaScript",
     "Python",
     "Node.js",
+    "Rust",
+    "PHP",
+    "WordPress",
+    "Cloudflare Workers",
     "PostgreSQL",
     "Cloud Architecture",
   ],
@@ -108,13 +112,20 @@ const personJsonLd = {
     name: "Lamppost",
     url: "https://lamppost.org.bd",
   },
+  affiliation: { "@type": "CollegeOrUniversity", name: "BRAC University" },
+  memberOf: {
+    "@type": "Organization",
+    name: "BRACU Mongol-Tori",
+    url: "https://bracu-mongoltori.com",
+  },
   creator: [
     {
       "@type": "SoftwareApplication",
       name: "PreConnect",
       url: "https://preconnect.app",
       applicationCategory: "EducationalApplication",
-      operatingSystem: "Web, Android, iOS, Chrome Extension, Firefox Add-on",
+      operatingSystem:
+        "Web, Android, iOS, macOS, Chrome Extension, Firefox Add-on",
     },
     {
       "@type": "WebSite",

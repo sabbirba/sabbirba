@@ -1,10 +1,10 @@
 # <p align="center">Hi, I'm Sabbir Bin Abbas 👋</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:ff8c00&height=200&section=header&text=Sabbir%20Bin%20Abbas&fontSize=45&fontAlign=50&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Open%20Source%20Enthusiast&descAlign=50&descAlignY=65&animation=twinkling" alt="banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:ff8c00&height=200&section=header&text=Sabbir%20Bin%20Abbas&fontSize=45&fontAlign=50&fontAlignY=40&desc=Full%20Stack%20%26%20Mobile%20Developer%20%7C%20Open%20Source%20Enthusiast&descAlign=50&descAlignY=65&animation=twinkling" alt="banner"/>
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Hi+there!+Welcome+to+my+GitHub+profile.;Full+Stack+Developer+from+Bangladesh.;Community+Enthusiast+%7C+Lifelong+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Hi+there!+Welcome+to+my+GitHub+profile.;Full+Stack+%26+Mobile+Developer+from+Bangladesh.;Community+Enthusiast+%7C+Lifelong+Learner" alt="Typing SVG" />
 </p>
 
 ---
@@ -12,9 +12,29 @@
 ## <p align="center">👨‍💻 About Me</p>
 
 <p align="center">
-I'm Sabbir Bin Abbas, a passionate Software Engineer and Full Stack Developer from Bangladesh.<br>
-I love building modern web applications, exploring new technologies, and sharing knowledge with the community.
+I'm Sabbir Bin Abbas, a full stack and mobile developer from Bangladesh.<br>
+I love building modern web applications, exploring new technologies, and sharing knowledge with the community.<br>
+I build apps and websites used by students and non-profits in Bangladesh, including PreConnect, the student app for BRAC University.
 </p>
+
+<p align="center">
+Info-Tech Affairs Secretary at <a href="https://lamppost.org.bd">Lamppost</a> · Member, Network Team at <a href="https://bracu-mongoltori.com">BRACU Mongol-Tori</a>
+</p>
+
+<p align="center">
+  <a href="https://sabbirba.com/resume.pdf"><b>📄 Resume (PDF)</b></a>
+</p>
+
+---
+
+## <p align="center">🛠️ Projects</p>
+
+| Project                                                | What it is                                                                                                                                              |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [PreConnect](https://github.com/sabbirba/preconnect)   | Free, open-source app for BRAC University students: schedules, live seat status, CGPA and exam alerts. On iOS, Android, macOS, web, Chrome and Firefox. |
+| [Lamppost](https://lamppost.org.bd)                    | Website and in-house tools for a government-registered, youth-led non-profit.                                                                           |
+| [Agami](https://agami.bd)                              | Online shop for digital subscriptions with bKash payment, on Cloudflare Workers.                                                                        |
+| [preprinttui](https://github.com/sabbirba/preprinttui) | Terminal dashboard in Rust that shows PreConnect's printers live.                                                                                       |
 
 ---
 
@@ -41,6 +61,18 @@ I love building modern web applications, exploring new technologies, and sharing
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </p>
 
 ---

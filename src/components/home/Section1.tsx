@@ -27,20 +27,22 @@ const HomeSection1 = ({
             </span>
           </h1>
           <p className="text-center text-xl font-bold mt-4 dark:text-[var(--textColorLight)] text-[var(--textColorLight)]">
-            Passionate Full Stack Developer
+            Full Stack & Mobile Developer
           </p>
           <p className="text-sm/normal md:text-base/normal mt-2 dark:text-[var(--textColorLight)] text-[var(--textColorLight)] text-center max-w-2xl">
             I love building modern web applications, exploring new technologies,
-            and sharing knowledge with the community.
+            and sharing knowledge with the community. I build apps and websites
+            used by students and non-profits in Bangladesh, including
+            PreConnect, the student app for BRAC University.
           </p>
           <div className="mt-12 lg:mt-16 flex flex-col md:flex-row gap-4 items-center justify-center">
-            <Link
+            <a
               className="app__outlined_btn min-w-[4rem]"
-              href="/"
+              href="/resume.pdf"
               target="_blank"
             >
               Resume
-            </Link>
+            </a>
           </div>
         </Column>
         <div className="mt-12 lg:mt-16 w-full flex flex-col items-center">

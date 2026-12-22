@@ -1,6 +1,6 @@
-# Sabbir Bin Abbas — Software Engineer & Full Stack Developer
+# Sabbir Bin Abbas — Full Stack & Mobile Developer
 
-Sabbir Bin Abbas is a Software Engineer and Full Stack Developer based in Bangladesh, specializing in scalable web systems, mobile applications, and high-performance cloud infrastructure.
+Sabbir Bin Abbas is a full stack and mobile developer from Bangladesh who builds apps and websites used by students and non-profits, including PreConnect, the student app for BRAC University.
 
 ## Core Identity
 - **Full Name**: Sabbir Bin Abbas
@@ -10,17 +10,20 @@ Sabbir Bin Abbas is a Software Engineer and Full Stack Developer based in Bangla
 - **YouTube**: https://www.youtube.com/@Sabbirba10
 - **Instagram**: https://www.instagram.com/sabbir_bin_abbas
 - **Email**: mail@sabbirba.com
+- **Resume**: https://sabbirba.com/resume.pdf
 
-## Roles & Leadership
+## Roles
 - **Info-tech Affairs Secretary** at **Lamppost - light for rights..** (https://lamppost.org.bd): Technical management, web development, and maintenance for a government-registered youth-led non-profit voluntary organization in Bangladesh.
+- **Member, Network Team** at **BRACU Mongol-Tori** (https://bracu-mongoltori.com): BRAC University's student-led Mars rover project.
 
-## Major Projects Created & Maintained
-- **PreConnect** (https://preconnect.app): Academic companion, course planner, and advising portal for BRAC University students, available across Web, Android, iOS, Chrome Extension, and Firefox Add-on.
-- **Lamppost** (https://lamppost.org.bd): Official web platform for the government-registered non-profit voluntary organization.
+## Projects
+- **PreConnect** (https://preconnect.app, https://github.com/sabbirba/preconnect): Free, open-source app for BRAC University students with schedules, live seat status, CGPA and exam alerts. On iOS, Android, macOS, web, Chrome and Firefox.
+- **Lamppost** (https://lamppost.org.bd): Website and in-house tools for the non-profit.
+- **Agami** (https://agami.bd): Online shop for digital subscriptions with bKash payment, on Cloudflare Workers.
+- **preprinttui** (https://github.com/sabbirba/preprinttui): Terminal dashboard in Rust that shows PreConnect's printers live.
 
-## Technical Expertise
-- **Programming Languages**: JavaScript, TypeScript, Python, Dart, HTML, CSS
-- **Frontend & Mobile**: React.js, Next.js, Flutter, Tailwind CSS
-- **Backend & Databases**: Node.js, Express.js, PostgreSQL, MongoDB, Redis, SQLite
-- **Infrastructure & Cloud**: Docker, Traefik, Cloudflare Pages/Workers, Linux (Ubuntu), Git
-
+## Skills
+- **Programming Languages**: JavaScript, TypeScript, Python, Dart, PHP, Rust, Swift
+- **Frontend & Mobile**: HTML, CSS, React.js, Next.js, Tailwind CSS, Flutter
+- **Backend & Databases**: Node.js, Express.js, Hono, MongoDB, PostgreSQL, MySQL, SQLite, Redis, Firebase
+- **Cloud & Tools**: Cloudflare, Docker, Linux, WordPress, Git

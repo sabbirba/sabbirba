@@ -50,14 +50,8 @@ export interface ISkillListItem {
   title: string;
   items: ISkillItem[];
 }
-export enum SkillLevel {
-  Expert,
-  Intermediate,
-  Beginner,
-}
 interface ISkillItem {
   title: string;
-  level?: SkillLevel;
   icon?: string;
 }
 export interface ISocialLinkItem {
