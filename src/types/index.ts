@@ -34,6 +34,7 @@ export interface IProjectItem {
   projectType?: ProjectType;
   githubUrl?: string;
   url?: string;
+  stores?: { name: string; url: string; icon: IconDefinition }[];
   tags?: string[];
   screenshots?: string[];
   about?: string;

@@ -66,6 +66,23 @@ const ProjectItem = ({ project }: { project: IProjectItem }) => {
               />
             </Link>
           ) : null}
+
+          {project.stores?.map((store) => (
+            <Link
+              key={store.url}
+              href={store.url}
+              aria-label={`${project.title} on ${store.name}`}
+              title={store.name}
+              target="_blank"
+              className="app__outlined_btn rounded-full! p-2! lg:p-3! aspect-square! border-[var(--textColor)]!"
+            >
+              <FontAwesomeIcon
+                widthAuto
+                icon={store.icon}
+                className="text-base/6 text-[var(--textColor)]"
+              />
+            </Link>
+          ))}
         </Row>
       </Column>
 

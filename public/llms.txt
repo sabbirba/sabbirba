@@ -17,9 +17,12 @@ Sabbir Bin Abbas is a full stack and mobile developer from Bangladesh who builds
 - **Member, Network Team** at **BRACU Mongol-Tori** (https://bracu-mongoltori.com): BRAC University's student-led Mars rover project.
 
 ## Projects
-- **PreConnect** (https://preconnect.app, https://github.com/sabbirba/preconnect): Free, open-source app for BRAC University students with schedules, live seat status, CGPA and exam alerts. On iOS, Android, macOS, web, Chrome and Firefox.
+- **PreConnect App** (https://github.com/sabbirba/preconnect): Free, open-source app for BRAC University students with schedules, live seat status, CGPA and exam alerts. App Store: https://apps.apple.com/app/id6791423431, Google Play: https://play.google.com/store/apps/details?id=com.sabbirba.preconnect, Chrome: https://chromewebstore.google.com/detail/preconnect/fcfkbdogaciifaihbfhnaijfhdcjokca, Firefox: https://addons.mozilla.org/firefox/addon/preconnect/
+- **PreConnect Web** (https://preconnect.app): Student portal with live seat status, routine planner, schedules and a CGPA calculator.
+- **PreConnect API** (https://api.preconnect.app): The service behind PreConnect: live seat updates, bus times, academic calendar, notifications and campus printing.
 - **Lamppost** (https://lamppost.org.bd): Website and in-house tools for the non-profit.
 - **Agami** (https://agami.bd): Online shop for digital subscriptions with bKash payment, on Cloudflare Workers.
+- **FreeLabs** (https://freelabs.sabbirba.com): Finds empty computer labs at BRAC University by day and time slot.
 - **preprinttui** (https://github.com/sabbirba/preprinttui): Terminal dashboard in Rust that shows PreConnect's printers live.
 
 ## Skills
